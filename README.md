@@ -1,4 +1,5 @@
 # 🔧 Move Guard
+[![PR](https://img.shields.io/badge/PR-MystenLabs%2Fsui%2325470-blue)](https://github.com/MystenLabs/sui/pull/25470)
 
 [![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
