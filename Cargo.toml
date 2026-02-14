@@ -1,0 +1,21 @@
+[package]
+name = "move-guard"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <you@example.com>"]
+description = "Enhanced Move linter with diagnostic fix for SUI"
+license = "Apache-2.0"
+repository = "https://github.com/yourusername/move-guard"
+
+[[bin]]
+name = "move-guard"
+path = "src/main.rs"
+
+[dependencies]
+# Usa il compilatore SUI direttamente dal path
+move-compiler = { path = "../../sui-linter-fix/sui-core/external-crates/move/crates/move-compiler" }
+clap = { version = "4.4", features = ["derive"] }
+colored = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
